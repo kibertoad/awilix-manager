@@ -22,7 +22,7 @@ importers:
         version: 5.1.2(vitest@5.1.2)
       awilix:
         specifier: ^14.0.0
-        version: 14.0.0
+        version: 14.0.1
       del-cli:
         specifier: ^8.0.0
         version: 8.0.0
@@ -623,8 +623,8 @@ packages:
   ast-v8-to-istanbul@1.0.8:
     resolution: {integrity: sha512-lPdpagk13ANXV+HClJEpCZM7kUsl5XcvgqKzZhaj6Ve1ZFICcY2sGhAN1n1vT0tML6EclT7bfVgTxqL57Gkpow==}
 
-  awilix@14.0.0:
-    resolution: {integrity: sha512-YoTSDD1k/GpyD0V9qt3IYAwXS0QM/GO5qdEBi/bZEys3LBR2hjSon8G/TseFrfA1vvDDa6VBqHNCo7hiPnKvOQ==}
+  awilix@14.0.1:
+    resolution: {integrity: sha512-aqAc8megBo21HXsvKNuho6i42k0JpmSO3I1A56Se5mv0QG8Yeu6L3FY7tSDDJnS/8q9d63nEF4U58LjIdDyekg==}
     engines: {node: '>=20.0.0'}
 
   braces@3.0.3:
@@ -1264,7 +1264,7 @@ snapshots:
       estree-walker: 3.0.3
       js-tokens: 10.0.1
 
-  awilix@14.0.0:
+  awilix@14.0.1:
     dependencies:
       fast-glob: 3.3.3
 
